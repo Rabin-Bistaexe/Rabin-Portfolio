@@ -1,0 +1,215 @@
+
+/* =================================
+   1. CSS VARIABLES
+================================= */
+
+:root {
+    --bg-color: #f5f2eb;
+    --text-color: #333333;
+    --primary-color: #55745f;
+    --secondary-color: #d9e2d5;
+    --accent-color: #c47b5a;
+    --white-color: #ffffff;
+}
+
+
+/* =================================
+   2. GLOBAL STYLES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+header {
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+
+/* =================================
+   4. HERO SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    margin: 40px auto;
+    border: 1px solid #d9c9b9;
+    background-color: var(--secondary-color);
+}
+
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about {
+    padding: 80px 8%;
+}
+
+
+/* =================================
+   6. PROJECTS SECTION
+================================= */
+
+.projects {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.projects h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.project-card {
+    background-color: var(--white-color);
+    padding: 30px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.project-card a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.project-card a:hover {
+    color: var(--accent-color);
+}
+
+
+/* =================================
+   7. SKILLS SECTION
+================================= */
+
+.skills {
+    padding: 80px 8%;
+}
+
+
+/* =================================
+   8. CONTACT SECTION
+================================= */
+
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+
+/* =================================
+   9. FOOTER
+================================= */
+
+.footer {
+    padding: 25px 8%;
+    text-align: center;
+}
+
+
+/* =================================
+   10. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        width: 100%;
+        padding: 50px 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .skills,
+    .contact {
+        padding: 50px 20px;
+    }
+
+}
+.highlight {
+    border: 2px solid var(--accent-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
