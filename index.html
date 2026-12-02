@@ -1,155 +1,410 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rabin Bista | PortFolio</title>
+
+    <meta name="description"
+        content="Rabin Bista's personal portfolio showcasing backend development and data analytics projects.">
+
+    <meta name="author" content="Rabin Bista">
+
+    <title>Rabin Bista | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About me</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                RB<span>.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
         </nav>
 
     </header>
 
+
     <main>
+
+        <!-- HERO SECTION -->
         <section id="home" class="hero">
-            <h1 id="hero-name">RABIN BISTA</h1>
-             <h2>IT Student & Aspiring Developer</h2>
 
-    <p id="hero-description">
-        I'm interested in backend development and data analytics.
-        I enjoy learning new technologies and building practical projects.
-    </p>
+            <div class="hero-content">
 
-    <a href="#projects">Explore My Works</a>
+                <p class="hero-label">
+                    HELLO, I'M
+                </p>
 
+                <h1 id="hero-name">
+                    Rabin Bista<span>.</span>
+                </h1>
 
-        </section>
+                <h2>
+                    IT Student & Aspiring Developer
+                </h2>
 
-        <section id="about" class="about">
-            <h2>About Me</h2>
+                <p class="hero-description">
 
-    <p>
-        I'm an IT student passionate about technology,
-        problem-solving, and continuous learning.
-    </p>
+                    I'm interested in backend development and
+                    data analytics. I enjoy learning new technologies,
+                    solving problems, and building practical projects.
 
-    <p>
-        Currently, I'm exploring backend development,
-        databases, and data analytics while working
-        on practical projects.
-    </p>
+                </p>
 
-        </section>
+                <div class="hero-buttons">
 
-        <section id="skills" class="skills">
-            <h2>My Toolkit</h2>
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work
+                    </a>
 
-    <h3>Backend Development</h3>
-    <ul>
-        <li>JavaScript</li>
-        <li>Node.js</li>
-        <li>Express.js</li>
-        <li>PostgreSQL</li>
-    </ul>
+                    <a href="#contact" class="btn btn-outline">
+                        Get In Touch
+                    </a>
 
-    <h3>Data Analytics</h3>
-    <ul>
-        <li>Python</li>
-        <li>Microsoft Excel</li>
-        <li>Power BI</li>
-    </ul>
+                </div>
 
-    <h3>Tools</h3>
-    <ul>
-        <li>Git</li>
-        <li>GitHub</li>
-        <li>VS Code</li>
-    </ul>
+            </div>
+
+            <div class="hero-decoration">
+
+                <span>01</span>
+                <p>LEARN. BUILD. IMPROVE.</p>
+
+            </div>
 
         </section>
 
-        <section id="projects" class="projects">
-            <article class="project-card">
-            <h3>Employee Management API</h3>
-            <p>
-            A backend application built using Node.js,
-            Express.js, and PostgreSQL with CRUD operations.
-            </p>
-                    <a href="https://github.com/Rabin-Bistaexe/employee-management-api"
-           target="_blank">
-            View Project
-        </a>
 
-            </article>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about">
 
-             <article class="project-card">
+            <div class="section-heading">
 
-        <h3>Sales Performance Dashboard</h3>
+                <p class="section-label">A LITTLE INTRODUCTION</p>
 
-        <p>
-            A dashboard project focused on analysing
-            sales performance and presenting business insights.
-        </p>
+                <h2>About Me</h2>
 
-        <a href="https://github.com/Rabin-Bistaexe/Sales-Dashboard-Demo"
-           target="_blank">
-            View Project
-        </a>
+            </div>
 
-    </article>
+            <div class="about-content">
 
+                <div class="about-text">
+
+                    <p>
+
+                        I'm an IT student passionate about technology,
+                        problem-solving, and continuous learning.
+
+                    </p>
+
+                    <p>
+
+                        Currently, I'm exploring backend development,
+                        databases, and data analytics while working
+                        on practical projects to strengthen my skills.
+
+                    </p>
+
+                    <p>
+
+                        I believe in learning by building, improving
+                        through experience, and staying curious about
+                        new technologies.
+
+                    </p>
+
+                </div>
+
+                <div class="about-highlight">
+
+                    <span class="highlight-number">01</span>
+
+                    <h3>Learning Through Practice</h3>
+
+                    <p>
+
+                        Focused on building real-world projects
+                        and developing practical technical skills.
+
+                    </p>
+
+                </div>
+
+            </div>
 
         </section>
 
-<section id="contact" class="contact">
 
-    <h2>Let's Connect</h2>
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills">
 
-    <p>
-        Have an opportunity or just want to talk?
-        Feel free to reach out.
-    </p>
+            <div class="section-heading">
 
-    <a href="mailto:bistarabin85@gmail.com">
-        Send Me an Email
-    </a>
+                <p class="section-label">WHAT I WORK WITH</p>
 
-    <p>
-        <a href="https://www.linkedin.com/in/rabin-bista/"
-           target="_blank"
-           rel="noopener noreferrer">
-            LinkedIn
-        </a>
-    </p>
+                <h2>My Toolkit</h2>
 
-    <p>
-        <a href="https://github.com/Rabin-Bistaexe"
-           target="_blank"
-           rel="noopener noreferrer">
-            GitHub
-        </a>
-    </p>
+                <p>
+                    Technologies and tools I'm learning and working with.
+                </p>
 
-</section>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <h3>Backend Development</h3>
+
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <h3>Data Analytics</h3>
+
+                    <ul>
+                        <li>Python</li>
+                        <li>Microsoft Excel</li>
+                        <li>Power BI</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <h3>Tools & Technologies</h3>
+
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects">
+
+            <div class="section-heading">
+
+                <p class="section-label">SOME OF MY WORK</p>
+
+                <h2>Featured Projects</h2>
+
+                <p>
+                    A selection of projects I've worked on.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 1 -->
+                <article class="project-card">
+
+                    <div class="project-number">
+                        PROJECT 01
+                    </div>
+
+                    <h3>Employee Management API</h3>
+
+                    <p>
+
+                        A backend application built using Node.js,
+                        Express.js, and PostgreSQL, featuring
+                        employee management and CRUD operations.
+
+                    </p>
+
+                    <div class="project-tags">
+
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>PostgreSQL</span>
+
+                    </div>
+
+                    <a
+                        href="https://github.com/Rabin-Bistaexe/employee-management-api"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+
+                        View on GitHub <span>↗</span>
+
+                    </a>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+                <article class="project-card">
+
+                    <div class="project-number">
+                        PROJECT 02
+                    </div>
+
+                    <h3>Sales Performance Dashboard</h3>
+
+                    <p>
+
+                        A dashboard project focused on analysing
+                        customer shopping behaviour and sales
+                        performance through business insights.
+
+                    </p>
+
+                    <div class="project-tags">
+
+                        <span>Data Analysis</span>
+                        <span>Dashboard</span>
+                        <span>Visualization</span>
+
+                    </div>
+
+                    <a
+                        href="https://github.com/Rabin-Bistaexe/Sales-Dashboard-Demo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+
+                        View on GitHub <span>↗</span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact">
+
+            <div class="contact-content">
+
+                <p class="section-label">LET'S CONNECT</p>
+
+                <h2>
+                    Have something in mind?
+                </h2>
+
+                <p>
+
+                    Whether it's an opportunity, a project,
+                    or just a conversation about technology,
+                    feel free to reach out.
+
+                </p>
+
+                <a
+                    href="mailto:bistarabin85@gmail.com"
+                    class="btn btn-primary">
+
+                    Say Hello
+
+                </a>
+
+                <div class="social-links">
+
+                    <a
+                        href="https://www.linkedin.com/in/rabin-bista/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        LinkedIn
+
+                    </a>
+
+                    <a
+                        href="https://github.com/Rabin-Bistaexe"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub
+
+                    </a>
+
+                    <a href="mailto:bistarabin85@gmail.com">
+
+                        Email
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <footer>
-        
-    <p>&copy; 2026 Rabin Bista. All rights reserved.</p>
 
-    <p>Built with HTML, CSS and JavaScript.</p>
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="current-year"></span> Rabin Bista.
+            All rights reserved.
+        </p>
+
+        <p>
+            Built with HTML, CSS and JavaScript.
+        </p>
+
     </footer>
+
+
     <script src="script.js"></script>
-    </script>
+
 </body>
+
 </html>
