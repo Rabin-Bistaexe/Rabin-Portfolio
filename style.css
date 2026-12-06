@@ -1,4 +1,5 @@
 
+/* Color variables */
 :root {
     --bg-color: #f5f2eb;
     --text-color: #333333;
@@ -8,6 +9,7 @@
     --white-color: #ffffff;
 }
 
+/* Reset and general styles */
 * {
     margin: 0;
     padding: 0;
@@ -26,6 +28,7 @@ h1, h2, h3 {
     font-weight: 650;
 }
 
+/* Navigation */
 header {
     padding: 20px 58px;
 }
@@ -68,6 +71,7 @@ header {
     display: none;
 }
 
+/* Common section headings */
 .section-heading {
     margin-bottom: 40px;
 }
@@ -92,6 +96,7 @@ header {
     margin-bottom: 12px;
 }
 
+/* Home section */
 .main {
     padding: 100px 58px;
     min-height: 80vh;
@@ -137,6 +142,7 @@ header {
     gap: 15px;
 }
 
+/* Buttons */
 .btn {
     display: inline-block;
     padding: 12px 28px;
@@ -171,6 +177,7 @@ header {
     transform: translateY(-3px);
 }
 
+/* About section */
 .about {
     padding: 80px 58px;
     background-color: var(--white-color);
@@ -204,7 +211,7 @@ header {
     transition: all 0.3s ease;
 }
 
-.about-highlight:hover{
+.about-highlight:hover {
     transform: translateY(-3px);
 }
 
@@ -225,6 +232,7 @@ header {
     line-height: 1.7;
 }
 
+/* Skills section */
 .skills {
     padding: 80px 58px;
 }
@@ -250,7 +258,6 @@ header {
 
 .skill-card:hover {
     transform: translateY(-5px);
-    
 }
 
 .skill-card h3 {
@@ -270,6 +277,7 @@ header {
     border-bottom: 1px solid var(--secondary-color);
 }
 
+/* Projects section */
 .projects {
     padding: 80px 58px;
     background-color: var(--white-color);
@@ -291,7 +299,6 @@ header {
 
 .project-card:hover {
     transform: translateY(-5px);
-    
 }
 
 .project-number {
@@ -343,6 +350,7 @@ header {
     color: var(--accent-color);
 }
 
+/* Contact section */
 .contact {
     padding: 80px 58px;
     background-color: var(--bg-color);
@@ -386,6 +394,7 @@ header {
     color: var(--accent-color);
 }
 
+/* Footer */
 .footer {
     padding: 25px 8%;
     background-color: var(--primary-color);
@@ -398,6 +407,7 @@ header {
     line-height: 1.6;
 }
 
+/* Tablet responsive design */
 @media (max-width: 900px) {
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -408,6 +418,7 @@ header {
     }
 }
 
+/* Mobile responsive design */
 @media (max-width: 600px) {
     header {
         padding: 20px;
@@ -454,8 +465,7 @@ header {
         gap: 18px;
     }
 
-    
-        .menu-toggle {
+    .menu-toggle {
         display: flex;
         flex-direction: column;
         gap: 5px;
@@ -490,5 +500,3 @@ header {
         position: relative;
     }
 }
-
-
