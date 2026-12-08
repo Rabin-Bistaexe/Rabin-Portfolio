@@ -42,6 +42,10 @@ h1, h2, h3 {
 /* Navigation */
 header {
     padding: 20px 58px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
 .navbar {
@@ -331,6 +335,7 @@ header {
 
 .project-card:hover {
     transform: translateY(-5px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-number {
